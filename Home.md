@@ -1,4 +1,3 @@
-## Cubies
 This is an android app for playing with cube based puzzles. It supports cubes of any arbitrary dimension. You can play with Rubik's cube, its derivatives like Rubik's Revenge (4x4x4), Professor's Cube (5x5x5), or a cube with random permutation like 2x3x6
 
 #### Basic functionalities
