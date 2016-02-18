@@ -22,6 +22,9 @@ This is an android app for playing with cube based puzzles. It supports cubes of
    - [ ] Read cube colors using the camera
    - [ ] Solve an actual physical cube (feed algorithm to a robot)
 
+### Technical details
+The cube is rendered using OpenGL (ES20)
+
 ### Known issues
 #### The touch detection is not proper.
 Currently, the code uses `glUnProject` to convert the 2D window coordinates to the 3D world coordinates. It works more or less fine along X axis, but as you go farther along Y or Z axis, the estimated values diverge away from the actual points. This makes it difficult to rotate the back face.
